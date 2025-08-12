@@ -1,0 +1,46 @@
+const cars = [
+  {
+    id: 1,
+    name: "Audi A4",
+    brand: "Audi",
+    type: "Luxury",
+    status: "Available",
+    seats: 5,
+    fuel: "Gasoline",
+    transmission: "Automatic",
+    features: ["GPS", "Leather Seats", "Sunroof"],
+    price: 105,
+    rating: 4.8,
+    image: "https://imgd.aeplcdn.com/370x208/n/cw/ec/51909/a4-exterior-right-front-three-quarter-2.jpeg?q=80",
+  },
+  {
+    id: 2,
+    name: "BMW X5",
+    brand: "BMW",
+    type: "SUV",
+    status: "Available",
+    seats: 7,
+    fuel: "Gasoline",
+    transmission: "Automatic",
+    features: ["GPS", "Leather Seats", "Sunroof"],
+    price: 120,
+    rating: 4.7,
+    image: "https://imgs.search.brave.com/03vUhczzlO5XjyvRSRxgdGyfbi2hnDTbi6NNSPAmH-s/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXQuY29t/L3cvZnVsbC9jL2Uv/NS8xNjg0MTg2LTM4/NDB4MjE2MC1kZXNr/dG9wLTRrLWJtdy14/NS1iYWNrZ3JvdW5k/LmpwZw",
+  },
+  {
+    id: 3,
+    name: "Ford Mustang",
+    brand: "Ford",
+    type: "Sports",
+    status: "Available",
+    seats: 4,
+    fuel: "Gasoline",
+    transmission: "Manual",
+    features: ["GPS", "Premium Audio", "Sport Mode"],
+    price: 85,
+    rating: 4.7,
+    image: "https://imgs.search.brave.com/A2WahGg5OlhlIksKQcYqbPXqd0WwH-7RYtv0t_5yEfc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJhY2Nlc3Mu/Y29tL2Z1bGwvMjkw/NDczOC5qcGc",
+  }
+];
+
+export default cars;
