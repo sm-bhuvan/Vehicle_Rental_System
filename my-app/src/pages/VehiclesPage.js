@@ -5,7 +5,7 @@ import cars from "../data/cars";
 
 export default function VehiclesPage() {
   return (
-    <div className="bg-gray-100 min-h-screen">
+    <div className="bg-gradient-to-r from-blue-50 to-indigo-100 min-h-screen">
       <Navbar />
       <div className="max-w-7xl mx-auto px-4 py-6">
         <h1 className="text-3xl font-bold">Available Vehicles</h1>
